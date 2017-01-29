@@ -2,17 +2,19 @@ Welcome to the ezflow wiki!
 
 # Introduction
 
+First, you can read the [README](https://github.com/St3ph-fr/ezflow).
+
+# What is an ezFlow version?
+
+An ezFlow version is the version of your Google Doc saved with a custom name. You can retrieve it easily
+
+# What is an ezFlow workflow?
+
+// TODO
+
 # Install ezFlow
 
 In order to install ezFlow for Google Docs, you have to follow this link : https://chrome.google.com/webstore/detail/ezflow-for-google-docs/mlpcimiaekegdmpifgehkladofdfafpi
-
-# Save a revision
-
-# Create a workflow
-
-## Workflow with Google validators
-
-## Workflow with non Google validators
 
 # Open an issue or a feature request
 
